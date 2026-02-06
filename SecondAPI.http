@@ -1,0 +1,36 @@
+@rootURL = http://localhost:5000
+
+GET {{rootURL}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books/2
+Accept: application/json
+
+###
+POST {{rootURL}}/api/books
+Content-Type: application/json
+
+{
+  "title": "Aethiopean Man",
+  "author": "Godfrey Achu",
+  "yearPublished": "2033"
+}
+
+###
+PUT {{rootURL}}/api/books/4
+Content-Type: application/json
+{
+  "id": 4,
+  "title": "intergalacticweatherman2",
+  "author": "Godfrey Achu",
+  "yearPublished": "2031"
+}
+
+###
+DELETE {{rootURL}}/api/books/4
+Accept: application/json 

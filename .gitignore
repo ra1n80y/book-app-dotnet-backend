@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+
+# Logs
+*.log
+
+# Rider
+.idea/
+
+# MacOS
+.DS_Store
+
+# Others
+*.db
